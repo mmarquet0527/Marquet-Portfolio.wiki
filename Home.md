@@ -1,10 +1,14 @@
-# Heading 1
-Here is my text beneath heading 1.
+# Tables
+This is where I practice tables.
 
 | Column 1 | Column 2 |
 --- | ---
 | Concept 1 | Description 1 |
 | Concept 2 | Description 2 |
+
+## Font Styles
+
+This is where I practice font styles.
 
 * This creates bullet points.
 
@@ -14,11 +18,6 @@ You can also just make one word <b>BOLD</b>.
 
 _Here are some italics for fun._ These are _SO_ fun.
 
-## Heading 2
-Here is my text beneath heading 2.
+### Mail Link
 
-_I am testing this symbol._
-
-### Heading 3
-
-Welcome to the Marquet-Portfolio wiki!
+[mspope1992@gmail.com](mailto:mspope1992@gmail.com) 
