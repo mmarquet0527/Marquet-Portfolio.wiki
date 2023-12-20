@@ -23,8 +23,10 @@ _Here are some italics for fun._ These are _SO_ fun.
 [mspope1992@gmail.com](mailto:mspope1992@gmail.com) 
 
 # Table of Contents - Example 1
-1. [My Topic Title1](#My-Topic-Title1)
-2. [My Topic Title2](#My-Topic-Title2)
+1. [Mail Link](#Mail-Link)
+2. [Tables](#Tables)
+
+Since these link to actual headings within this repository (as opposed to the examples below), clicking on them will take you to the associated section.
 
 # Table of Contents - Example 2
 [My Topic Title1](#My-Topic-Title1) 
