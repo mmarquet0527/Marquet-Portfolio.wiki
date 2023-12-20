@@ -1,3 +1,13 @@
+# YouTube Video
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=3CWJNqyub3o"> 
+		<img src="https://img.youtube.com/vi/3CWJNqyub3o/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
+
+
 # Tables
 This is where I practice tables.
 
@@ -29,9 +39,9 @@ _Here are some italics for fun._ These are _SO_ fun.
 Since these link to actual headings within this repository (as opposed to the examples below), clicking on them will take you to the associated section.
 
 # Table of Contents - Example 2
-[My Topic Title1](#My-Topic-Title1) 
+[Tables](#tables) 
 
-[My Topic Title2](#My-Topic-Title2)
+[Font Styles](#font-styles)
 
 # Table of Contents - Example 3
 ### [My Topic Title1](#My-Topic-Title1)
